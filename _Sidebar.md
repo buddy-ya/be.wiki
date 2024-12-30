@@ -8,7 +8,7 @@
 # [협업 컨벤션](협업-컨벤션)
 - [브랜치 전략](깃-브랜치-전략#브랜치-전략)
 - [깃 커밋 컨벤션](깃-브랜치-전략#깃-커밋-컨벤션)
-- [PR 작성 가이드](깃-브랜치-전략#깃-커밋-컨벤션)
+- [PR 작성 가이드](https://github.com/buddy-ya/be/wiki/PR-%EC%9E%91%EC%84%B1-%EA%B0%80%EC%9D%B4%EB%93%9C)
 - [Issue 작성 가이드](https://github.com/buddy-ya/be/wiki/issue-%EC%9E%91%EC%84%B1-%EA%B0%80%EC%9D%B4%EB%93%9C)
 ---
 
