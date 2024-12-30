@@ -1,6 +1,6 @@
 # [Home](Home)
 - 목차
-  - [팀 문화](Home#팀-문화)
+  - [팀 문화](https://youtube.com/watch?v=XlI5p2EsepY)
   - [🚀 나아가는 방법(그라운드 룰)](Home#나아가는-방법그라운드-룰)
 
 ---
