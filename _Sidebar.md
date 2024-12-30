@@ -5,7 +5,7 @@
 
 ---
 
-# [협업 컨벤션](https://github.com/buddy-ya/be/wiki/%ED%98%91%EC%97%85-%EB%B0%A9%EC%8B%9D)
+# [협업 컨벤션](협업-컨벤션)
 - [협업 방식](깃-브랜치-전략#브랜치-전략)
 - [브랜치 전략](깃-브랜치-전략#브랜치-전략)
 - [깃 커밋 컨벤션](https://github.com/buddy-ya/be/wiki/%EA%B9%83-%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98)
