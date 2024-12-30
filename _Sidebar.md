@@ -1,6 +1,6 @@
 # [Home](Home)
 - [프로젝트 소개](asd)
-- [팀원 소개](https://github.com/buddy-ya/be/wiki/%ED%8C%80-%EB%AC%B8%ED%99%94)
+- [팀원 소개](팀원-소개)
 - [팀 문화](https://github.com/buddy-ya/be/wiki/%ED%8C%80-%EB%AC%B8%ED%99%94)
 
 ---
