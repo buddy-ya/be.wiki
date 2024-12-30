@@ -1,6 +1,6 @@
 # [Home](Home)
 - 목차
-  - [팀 문화](https://youtube.com/watch?v=XlI5p2EsepY)
+  - [팀 문화](https://github.com/buddy-ya/be/wiki/%ED%8C%80-%EB%AC%B8%ED%99%94)
   - [🚀 나아가는 방법(그라운드 룰)](Home#나아가는-방법그라운드-룰)
 
 ---
