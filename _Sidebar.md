@@ -14,5 +14,5 @@
 ---
 
 # [백엔드 코드 컨벤션](백엔드-코드-컨벤션)
-- [패키지 구조](abc)
+- [패키지 구조](https://github.com/buddy-ya/be/wiki/%ED%8C%A8%ED%82%A4%EC%A7%80-%EA%B5%AC%EC%A1%B0)
 - [Issue 작성 가이드](abc)
